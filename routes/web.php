@@ -14,3 +14,11 @@ Route::post('/welcome', [FormController::class, 'kirim']);
 // Route::get('/master', function(){
 //     return view('layout/master');
 // });
+
+Route::get('/test', function(){
+     return 'hallo';
+ });
+
+ Route::get('/about', function(){
+     return 'hallo';
+ });
